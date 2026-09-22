@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0836-rectangle-overlap](https://github.com/pyakio/DSAwithJAVA/tree/master/0836-rectangle-overlap) |
 | [3524-find-x-value-of-array-i](https://github.com/pyakio/DSAwithJAVA/tree/master/3524-find-x-value-of-array-i) |
 | [3525-find-x-value-of-array-ii](https://github.com/pyakio/DSAwithJAVA/tree/master/3525-find-x-value-of-array-ii) |
 ## Dynamic Programming
@@ -27,4 +28,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3525-find-x-value-of-array-ii](https://github.com/pyakio/DSAwithJAVA/tree/master/3525-find-x-value-of-array-ii) |
+## Geometry
+|  |
+| ------- |
+| [0836-rectangle-overlap](https://github.com/pyakio/DSAwithJAVA/tree/master/0836-rectangle-overlap) |
 <!---LeetCode Topics End-->
