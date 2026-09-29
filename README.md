@@ -43,7 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
-| [0160-intersection-of-two-linked-lists](https://github.com/pyakio/DSAwithJAVA/tree/master/0160-intersection-of-two-linked-lists) |
+| [0160-intersection-of-two-linked-lists](https://github.com/pyakio/DSAwithJAVA/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [1096-brace-expansion-ii](https://github.com/pyakio/DSAwithJAVA/tree/master/1096-brace-expansion-ii) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/pyakio/DSAwithJAVA/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/pyakio/DSAwithJAVA/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
@@ -85,9 +85,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
-| [0160-intersection-of-two-linked-lists](https://github.com/pyakio/DSAwithJAVA/tree/master/0160-intersection-of-two-linked-lists) |
+| [0160-intersection-of-two-linked-lists](https://github.com/pyakio/DSAwithJAVA/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 ## Two Pointers
 |  |
 | ------- |
-| [0160-intersection-of-two-linked-lists](https://github.com/pyakio/DSAwithJAVA/tree/master/0160-intersection-of-two-linked-lists) |
+| [0160-intersection-of-two-linked-lists](https://github.com/pyakio/DSAwithJAVA/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 <!---LeetCode Topics End-->
