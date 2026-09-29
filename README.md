@@ -2,83 +2,92 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
 ## String
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [1096-brace-expansion-ii](https://github.com/pyakio/DSAwithJAVA/tree/master/1096-brace-expansion-ii) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/pyakio/DSAwithJAVA/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/pyakio/DSAwithJAVA/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/pyakio/DSAwithJAVA/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [3498-reverse-degree-of-a-string](https://github.com/pyakio/DSAwithJAVA/tree/master/3498-reverse-degree-of-a-string) |
 ## Simulation
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [3498-reverse-degree-of-a-string](https://github.com/pyakio/DSAwithJAVA/tree/master/3498-reverse-degree-of-a-string) |
 ## Array
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/pyakio/DSAwithJAVA/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/pyakio/DSAwithJAVA/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [3524-find-x-value-of-array-i](https://github.com/pyakio/DSAwithJAVA/tree/master/3524-find-x-value-of-array-i) |
 | [3525-find-x-value-of-array-ii](https://github.com/pyakio/DSAwithJAVA/tree/master/3525-find-x-value-of-array-ii) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/pyakio/DSAwithJAVA/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
 ## Math
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0836-rectangle-overlap](https://github.com/pyakio/DSAwithJAVA/tree/master/0836-rectangle-overlap) |
 | [3524-find-x-value-of-array-i](https://github.com/pyakio/DSAwithJAVA/tree/master/3524-find-x-value-of-array-i) |
 | [3525-find-x-value-of-array-ii](https://github.com/pyakio/DSAwithJAVA/tree/master/3525-find-x-value-of-array-ii) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/pyakio/DSAwithJAVA/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
 ## Dynamic Programming
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [3524-find-x-value-of-array-i](https://github.com/pyakio/DSAwithJAVA/tree/master/3524-find-x-value-of-array-i) |
 ## Segment Tree
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [3525-find-x-value-of-array-ii](https://github.com/pyakio/DSAwithJAVA/tree/master/3525-find-x-value-of-array-ii) |
 ## Geometry
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0836-rectangle-overlap](https://github.com/pyakio/DSAwithJAVA/tree/master/0836-rectangle-overlap) |
 ## Hash Table
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0160-intersection-of-two-linked-lists](https://github.com/pyakio/DSAwithJAVA/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [1096-brace-expansion-ii](https://github.com/pyakio/DSAwithJAVA/tree/master/1096-brace-expansion-ii) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/pyakio/DSAwithJAVA/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/pyakio/DSAwithJAVA/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 ## Binary Search
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/pyakio/DSAwithJAVA/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 ## Sliding Window
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/pyakio/DSAwithJAVA/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 ## Prefix Sum
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/pyakio/DSAwithJAVA/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 ## Backtracking
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [1096-brace-expansion-ii](https://github.com/pyakio/DSAwithJAVA/tree/master/1096-brace-expansion-ii) |
 ## Stack
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [1096-brace-expansion-ii](https://github.com/pyakio/DSAwithJAVA/tree/master/1096-brace-expansion-ii) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/pyakio/DSAwithJAVA/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/pyakio/DSAwithJAVA/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 ## Breadth-First Search
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [1096-brace-expansion-ii](https://github.com/pyakio/DSAwithJAVA/tree/master/1096-brace-expansion-ii) |
 ## Sorting
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [1096-brace-expansion-ii](https://github.com/pyakio/DSAwithJAVA/tree/master/1096-brace-expansion-ii) |
 ## Bracket Sequences
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/pyakio/DSAwithJAVA/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/pyakio/DSAwithJAVA/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0160-intersection-of-two-linked-lists](https://github.com/pyakio/DSAwithJAVA/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0160-intersection-of-two-linked-lists](https://github.com/pyakio/DSAwithJAVA/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 <!---LeetCode Topics End-->
