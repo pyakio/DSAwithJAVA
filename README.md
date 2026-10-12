@@ -2,8 +2,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
 ## String
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0020-valid-parentheses](https://github.com/pyakio/DSAwithJAVA/tree/main/0020-valid-parentheses/) | Easy |
 | [0022-generate-parentheses](https://github.com/pyakio/DSAwithJAVA/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/pyakio/DSAwithJAVA/tree/main/0032-longest-valid-parentheses/) | Hard |
@@ -20,12 +20,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/pyakio/DSAwithJAVA/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [3498-reverse-degree-of-a-string](https://github.com/pyakio/DSAwithJAVA/tree/master/3498-reverse-degree-of-a-string) |
 ## Simulation
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [3498-reverse-degree-of-a-string](https://github.com/pyakio/DSAwithJAVA/tree/master/3498-reverse-degree-of-a-string) |
 ## Array
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/pyakio/DSAwithJAVA/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/pyakio/DSAwithJAVA/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/pyakio/DSAwithJAVA/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
@@ -36,58 +36,58 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3525-find-x-value-of-array-ii](https://github.com/pyakio/DSAwithJAVA/tree/master/3525-find-x-value-of-array-ii) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/pyakio/DSAwithJAVA/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
 ## Math
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0836-rectangle-overlap](https://github.com/pyakio/DSAwithJAVA/tree/master/0836-rectangle-overlap) |
 | [3524-find-x-value-of-array-i](https://github.com/pyakio/DSAwithJAVA/tree/master/3524-find-x-value-of-array-i) |
 | [3525-find-x-value-of-array-ii](https://github.com/pyakio/DSAwithJAVA/tree/master/3525-find-x-value-of-array-ii) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/pyakio/DSAwithJAVA/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
 ## Dynamic Programming
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0022-generate-parentheses](https://github.com/pyakio/DSAwithJAVA/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/pyakio/DSAwithJAVA/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0678-valid-parenthesis-string](https://github.com/pyakio/DSAwithJAVA/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/pyakio/DSAwithJAVA/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [3524-find-x-value-of-array-i](https://github.com/pyakio/DSAwithJAVA/tree/master/3524-find-x-value-of-array-i) |
 ## Segment Tree
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [3525-find-x-value-of-array-ii](https://github.com/pyakio/DSAwithJAVA/tree/master/3525-find-x-value-of-array-ii) |
 ## Geometry
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0836-rectangle-overlap](https://github.com/pyakio/DSAwithJAVA/tree/master/0836-rectangle-overlap) |
 ## Hash Table
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0160-intersection-of-two-linked-lists](https://github.com/pyakio/DSAwithJAVA/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [1096-brace-expansion-ii](https://github.com/pyakio/DSAwithJAVA/tree/master/1096-brace-expansion-ii) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/pyakio/DSAwithJAVA/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/pyakio/DSAwithJAVA/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/pyakio/DSAwithJAVA/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
 ## Binary Search
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/pyakio/DSAwithJAVA/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [2333-minimum-sum-of-squared-difference](https://github.com/pyakio/DSAwithJAVA/tree/master/2333-minimum-sum-of-squared-difference) |
 ## Sliding Window
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/pyakio/DSAwithJAVA/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 ## Prefix Sum
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/pyakio/DSAwithJAVA/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 ## Backtracking
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0022-generate-parentheses](https://github.com/pyakio/DSAwithJAVA/tree/master/0022-generate-parentheses) |
 | [0301-remove-invalid-parentheses](https://github.com/pyakio/DSAwithJAVA/tree/master/0301-remove-invalid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/pyakio/DSAwithJAVA/tree/master/1096-brace-expansion-ii) |
 ## Stack
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0020-valid-parentheses](https://github.com/pyakio/DSAwithJAVA/tree/main/0020-valid-parentheses/) | Easy |
 | [0032-longest-valid-parentheses](https://github.com/pyakio/DSAwithJAVA/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0678-valid-parenthesis-string](https://github.com/pyakio/DSAwithJAVA/tree/main/0678-valid-parenthesis-string/) | Medium |
@@ -100,18 +100,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/pyakio/DSAwithJAVA/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/pyakio/DSAwithJAVA/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 ## Breadth-First Search
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0301-remove-invalid-parentheses](https://github.com/pyakio/DSAwithJAVA/tree/master/0301-remove-invalid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/pyakio/DSAwithJAVA/tree/master/1096-brace-expansion-ii) |
 ## Sorting
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [1096-brace-expansion-ii](https://github.com/pyakio/DSAwithJAVA/tree/master/1096-brace-expansion-ii) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/pyakio/DSAwithJAVA/tree/master/2333-minimum-sum-of-squared-difference) |
 ## Bracket Sequences
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0020-valid-parentheses](https://github.com/pyakio/DSAwithJAVA/tree/main/0020-valid-parentheses/) | Easy |
 | [0022-generate-parentheses](https://github.com/pyakio/DSAwithJAVA/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/pyakio/DSAwithJAVA/tree/main/0032-longest-valid-parentheses/) | Hard |
@@ -125,35 +125,35 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/pyakio/DSAwithJAVA/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/pyakio/DSAwithJAVA/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 ## Linked List
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0160-intersection-of-two-linked-lists](https://github.com/pyakio/DSAwithJAVA/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 ## Two Pointers
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0160-intersection-of-two-linked-lists](https://github.com/pyakio/DSAwithJAVA/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 ## Matrix
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/pyakio/DSAwithJAVA/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 ## Greedy
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0678-valid-parenthesis-string](https://github.com/pyakio/DSAwithJAVA/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/pyakio/DSAwithJAVA/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/pyakio/DSAwithJAVA/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [2333-minimum-sum-of-squared-difference](https://github.com/pyakio/DSAwithJAVA/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/pyakio/DSAwithJAVA/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
 ## Heap (Priority Queue)
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [2333-minimum-sum-of-squared-difference](https://github.com/pyakio/DSAwithJAVA/tree/master/2333-minimum-sum-of-squared-difference) |
 ## Enumeration
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [2778-sum-of-squares-of-special-elements](https://github.com/pyakio/DSAwithJAVA/tree/master/2778-sum-of-squares-of-special-elements) |
 ## Bit Manipulation
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/pyakio/DSAwithJAVA/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
 <!---LeetCode Topics End-->
