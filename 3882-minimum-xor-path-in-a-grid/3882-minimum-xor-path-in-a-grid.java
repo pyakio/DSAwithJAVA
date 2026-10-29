@@ -3,36 +3,41 @@ class Solution {
         int m = grid.length;
         int n = grid[0].length;
 
-        boolean[][][] dp = new boolean[m][n][1024];
+        final int MAX_XOR = 1024;
 
-        dp[0][0][grid[0][0]] = true;
+        int rows = Math.max(m, n);
+        int cols = Math.min(m, n);
+        boolean transpose = m < n;
 
-        for (int i = 0; i < m; i++) {
-            for (int j = 0; j < n; j++) {
+        boolean[][] dp = new boolean[cols][MAX_XOR];
+
+        for (int i = 0; i < rows; i++) {
+            for (int j = 0; j < cols; j++) {
+
+                int value = transpose ? grid[j][i] : grid[i][j];
+
                 if (i == 0 && j == 0) {
+                    dp[j][value] = true;
                     continue;
                 }
 
-                boolean[] up = new boolean[1024];
-                boolean[] left = new boolean[1024];
+                boolean[] up = dp[j];
+                boolean[] left = j > 0 ? dp[j - 1] : null;
 
-                if (i > 0) {
-                    up = dp[i - 1][j];
-                }
-                if (j > 0) {
-                    left = dp[i][j - 1];
-                }
-                for (int xorVal = 0; xorVal < 1024; xorVal++) {
-                    if (up[xorVal] || left[xorVal]) {
-                        int resultXorVal = xorVal ^ grid[i][j];
-                        dp[i][j][resultXorVal] = true;
+                boolean[] current = new boolean[MAX_XOR];
+
+                for (int x = 0; x < MAX_XOR; x++) {
+                    if (up[x] || (left != null && left[x])) {
+                        current[x ^ value] = true;
                     }
                 }
+                dp[j] = current;
             }
         }
-        for (int xorVal = 0; xorVal < 1024; xorVal++) {
-            if (dp[m - 1][n - 1][xorVal]) {
-                return xorVal;
+
+        for (int x = 0; x < MAX_XOR; x++) {
+            if (dp[cols - 1][x]) {
+                return x;
             }
         }
         return -1;
