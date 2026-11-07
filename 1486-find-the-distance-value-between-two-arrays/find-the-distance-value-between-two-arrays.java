@@ -1,41 +1,31 @@
 class Solution {
     public int findTheDistanceValue(int[] arr1, int[] arr2, int d) {
 
-        Arrays.sort(arr2);
+        int[] freq = new int[2001];
+        
+        for (int num : arr2) {
+            freq[num + 1000]++;
+        }
+
+        int[] prefix = new int[2002];
+
+        for (int i = 0; i < 2001; i++) {
+            prefix[i + 1] = prefix[i] + freq[i];
+        }
 
         int count = 0;
-        int n = arr2.length;
 
-        for (int i = 0; i < arr1.length; i++) {
+        for (int num : arr1) {
 
-            int j = lowerBound(arr2, arr1[i]);
+            int left = Math.max(-1000, num - d);
+            int right = Math.min(1000, num + d);
 
-            if (j == 0) {
-                count += (arr2[0] - arr1[i]) > d ? 1 : 0;
+            int found = prefix[right + 1001] - prefix[left + 1000];
 
-            } else if (j >= n) {
-                count += (arr1[i] - arr2[n - 1]) > d ? 1 : 0;
-
-            } else {
-                count += ((arr2[j] - arr1[i] > d) &&
-                          (arr1[i] - arr2[j - 1] > d)) ? 1 : 0;
+            if (found == 0) {
+                count++;
             }
         }
         return count;
-    }
-    private int lowerBound(int[] arr, int target) {
-        int low = 0;
-        int high = arr.length;
-
-        while (low < high) {
-            int mid = low + (high - low) / 2;
-
-            if (arr[mid] < target) {
-                low = mid + 1;
-            } else {
-                high = mid;
-            }
-        }
-        return low;
     }
 }
