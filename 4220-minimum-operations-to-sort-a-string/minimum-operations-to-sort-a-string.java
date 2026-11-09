@@ -1,41 +1,50 @@
+
 class Solution {
     public int minOperations(String s) {
         int n = s.length();
-        int[] freq = new int[26];
+
+        char minChar = 'z';
+        char maxChar = 'a';
+
+        int minCount = 0;
+        int maxCount = 0;
+
         boolean sorted = true;
 
         for (int i = 0; i < n; i++) {
-            freq[s.charAt(i) - 'a']++;
+            char ch = s.charAt(i);
 
-            if (i > 0 && s.charAt(i - 1) > s.charAt(i)) {
+            if (i > 0 && s.charAt(i - 1) > ch) {
                 sorted = false;
             }
+            if (ch < minChar) {
+                minChar = ch;
+                minCount = 1;
+            } else if (ch == minChar) {
+                minCount++;
+            }
+            if (ch > maxChar) {
+                maxChar = ch;
+                maxCount = 1;
+            } else if (ch == maxChar) {
+                maxCount++;
+            }
         }
-
         if (sorted) return 0;
+
         if (n == 2) return -1;
-
-        int min = 0;
-        int max = 25;
-
-        while (freq[min] == 0) min++;
-        while (freq[max] == 0) max--;
 
         char first = s.charAt(0);
         char last = s.charAt(n - 1);
 
-        if (first == (char) ('a' + min) ||
-            last == (char) ('a' + max)) {
+        if (first == minChar || last == maxChar) {
             return 1;
         }
 
-        if (first == (char) ('a' + max) &&
-            last == (char) ('a' + min) &&
-            freq[max] == 1 &&
-            freq[min] == 1) {
+        if (first == maxChar && last == minChar &&
+            minCount == 1 && maxCount == 1) {
             return 3;
         }
-
         return 2;
     }
 }
