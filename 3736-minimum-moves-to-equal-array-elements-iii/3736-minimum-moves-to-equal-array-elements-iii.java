@@ -1,12 +1,19 @@
 class Solution {
     public int minMoves(int[] nums) {
-        int max = nums[0];
-        int sum = 0;
+        int[] freq = new int[101];
+        int max = 0;
 
         for (int num : nums) {
+            freq[num]++;
             max = Math.max(max, num);
-            sum += num;
         }
-        return nums.length * max - sum;
+
+        int moves = 0;
+
+        for (int i = 1; i <= max; i++) {
+            moves += (max - i) * freq[i];
+        }
+
+        return moves;
     }
 }
