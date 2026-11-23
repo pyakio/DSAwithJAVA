@@ -1,23 +1,25 @@
 class ProductOfNumbers {
-    List<Integer> numbers;
+    List<Integer> pre_prod;
 
     public ProductOfNumbers() {
-        numbers = new ArrayList<>();
+        pre_prod = new ArrayList<>();
+        pre_prod.add(1);
     }
 
     public void add(int num) {
-        numbers.add(num);
+        if (num == 0) {
+            pre_prod = new ArrayList<>();
+            pre_prod.add(1);
+        } else {
+            pre_prod.add(pre_prod.get(pre_prod.size() - 1) * num);
+        }
     }
 
     public int getProduct(int k) {
-        int product = 1;
-        int n = numbers.size();
+        int n = pre_prod.size();
 
-        for (int i = n - k; i < n; i++) {
-            product *= numbers.get(i);
-        }
-
-        return product;
+        if (k >= n) return 0;
+        return pre_prod.get(n - 1) / pre_prod.get(n - k - 1);
     }
 }
 
