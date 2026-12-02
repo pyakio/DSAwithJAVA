@@ -1,61 +1,72 @@
 class Solution {
+
     public String smallestStringWithSwaps(String s, List<List<Integer>> pairs) {
         int n = s.length();
 
-        ArrayList<Integer>[] graph = new ArrayList[n];
+        int[] parent = new int[n];
+        int[] size = new int[n];
 
-        for(int i = 0; i < n; i++) {
-            graph[i] = new ArrayList<>();
+        for (int i = 0; i < n; i++) {
+            parent[i] = i;
+            size[i] = 1;
         }
 
-        for(List<Integer> edge : pairs) {
-            int u = edge.get(0);
-            int v = edge.get(1);
-
-            graph[u].add(v);
-            graph[v].add(u);
+        for (List<Integer> pair : pairs) {
+            union(parent, size, pair.get(0), pair.get(1));
         }
 
-        boolean[] visited = new boolean[n];
+        int[] freq = new int[n * 26];
+        int[] rootOf = new int[n];
 
-        StringBuilder str = new StringBuilder(s);
+        for (int i = 0; i < n; i++) {
+            int root = find(parent, i);
+            rootOf[i] = root;
+            freq[root * 26 + s.charAt(i) - 'a']++;
+        }
 
-        for(int i = 0; i < n; i++){
+        int[] nextChar = new int[n];
+        char[] ans = new char[n];
 
-            if(visited[i]) continue;
+        for (int i = 0; i < n; i++) {
+            int root = rootOf[i];
+            int base = root * 26;
+            int c = nextChar[root];
 
-            ArrayList<Integer> indices = new ArrayList<>();
-            ArrayList<Character> chars = new ArrayList<>();
-
-            ArrayDeque<Integer> q = new ArrayDeque<>();
-
-            q.add(i);
-            visited[i] = true;
-
-            while(!q.isEmpty()) {
-
-                int curr = q.remove();
-
-                indices.add(curr);
-                chars.add(s.charAt(curr));
-
-                for(int neigh : graph[curr]) {
-
-                    if(!visited[neigh]) {
-                        visited[neigh] = true;
-                        q.add(neigh);
-                    }
-                }
+            while (freq[base + c] == 0) {
+                c++;
             }
 
-            Collections.sort(indices);
-            Collections.sort(chars);
-
-            for(int j = 0; j < indices.size(); j++) {
-                str.setCharAt(indices.get(j), chars.get(j));
-            }
+            ans[i] = (char) ('a' + c);
+            freq[base + c]--;
+            nextChar[root] = c;
         }
 
-        return str.toString();
+        return new String(ans);
+    }
+
+    private int find(int[] parent, int x) {
+        while (parent[x] != x) {
+            parent[x] = parent[parent[x]];
+            x = parent[x];
+        }
+        return x;
+    }
+
+    private void union(int[] parent, int[] size, int a, int b) {
+        int rootA = find(parent, a);
+        int rootB = find(parent, b);
+
+        if (rootA == rootB) {
+            return;
+        }
+
+        if (size[rootA] < size[rootB]) {
+            int temp = rootA;
+            rootA = rootB;
+            rootB = temp;
+        }
+
+        parent[rootB] = rootA;
+        size[rootA] += size[rootB];
     }
 }
