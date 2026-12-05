@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/pyakio/DSAwithJAVA/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/pyakio/DSAwithJAVA/tree/master/2409-count-days-spent-together) |
 | [3498-reverse-degree-of-a-string](https://github.com/pyakio/DSAwithJAVA/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/pyakio/DSAwithJAVA/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/pyakio/DSAwithJAVA/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/pyakio/DSAwithJAVA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Simulation
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/pyakio/DSAwithJAVA/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/pyakio/DSAwithJAVA/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/pyakio/DSAwithJAVA/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/pyakio/DSAwithJAVA/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -169,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/pyakio/DSAwithJAVA/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/pyakio/DSAwithJAVA/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/pyakio/DSAwithJAVA/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/pyakio/DSAwithJAVA/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
