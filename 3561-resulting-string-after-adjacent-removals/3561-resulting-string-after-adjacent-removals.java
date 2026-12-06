@@ -1,22 +1,23 @@
 class Solution {
     public String resultingString(String s) {
-        StringBuilder st = new StringBuilder();
+        char[] arr = s.toCharArray();
+        int top = 0;
 
-        for (int i = 0; i < s.length(); i++) {
-            char curr = s.charAt(i);
+        for (int i = 0; i < arr.length; i++) {
+            char curr = arr[i];
 
-            if (st.length() > 0) {
-                char top = st.charAt(st.length() - 1);
-                int diff = Math.abs(top - curr);
-
-                if (diff == 1 || diff == 25) {
-                    st.deleteCharAt(st.length() - 1);
-                    continue;
-                }
+            if (top > 0 && isAdjacent(arr[top - 1], curr)) {
+                top--;
+            } else {
+                arr[top++] = curr;
             }
-
-            st.append(curr);
         }
-        return st.toString();
+
+        return new String(arr, 0, top);
+    }
+
+    private boolean isAdjacent(char a, char b) {
+        int diff = Math.abs(a - b);
+        return diff == 1 || diff == 25;
     }
 }
