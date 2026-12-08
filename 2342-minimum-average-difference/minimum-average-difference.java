@@ -1,8 +1,8 @@
 class Solution {
     public int minimumAverageDifference(int[] nums) {
         int n = nums.length;
-
         long totalSum = 0;
+        
         for (int x : nums) {
             totalSum += x;
         }
@@ -15,10 +15,8 @@ class Solution {
             leftSum += nums[i];
 
             long rightSum = totalSum - leftSum;
-
             long leftAvg = leftSum / (i + 1);
             long rightAvg = (i == n - 1) ? 0 : rightSum / (n - i - 1);
-
             long diff = Math.abs(leftAvg - rightAvg);
 
             if (diff < minDiff) {
@@ -26,7 +24,6 @@ class Solution {
                 ans = i;
             }
         }
-
         return ans;
     }
 }
