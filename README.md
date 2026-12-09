@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/pyakio/DSAwithJAVA/tree/main/0001-two-sum/) | Easy |
 | [0217-contains-duplicate](https://github.com/pyakio/DSAwithJAVA/tree/master/0217-contains-duplicate) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/pyakio/DSAwithJAVA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/pyakio/DSAwithJAVA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/pyakio/DSAwithJAVA/tree/main/0001-two-sum/) | Easy |
 | [0160-intersection-of-two-linked-lists](https://github.com/pyakio/DSAwithJAVA/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0217-contains-duplicate](https://github.com/pyakio/DSAwithJAVA/tree/master/0217-contains-duplicate) |
 | [1096-brace-expansion-ii](https://github.com/pyakio/DSAwithJAVA/tree/master/1096-brace-expansion-ii) |
