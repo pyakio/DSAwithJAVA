@@ -1,20 +1,20 @@
 class Solution {
     public int[] arrayChange(int[] nums, int[][] operations) {
-        Map<Integer, Integer> pos = new HashMap<>();
+        int[] index = new int[1000001];
 
         for (int i = 0; i < nums.length; i++) {
-            pos.put(nums[i], i);
+            index[nums[i]] = i + 1;
         }
 
         for (int[] op : operations) {
             int old = op[0];
             int newV = op[1];
-            int idx = pos.get(old);
+            int idx = index[old] - 1;
 
             nums[idx] = newV;
 
-            pos.remove(old);
-            pos.put(newV, idx);
+            index[newV] = idx + 1;
+            index[old] = 0;
         }
         return nums;
     }
