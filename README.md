@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/pyakio/DSAwithJAVA/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/pyakio/DSAwithJAVA/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0301-remove-invalid-parentheses](https://github.com/pyakio/DSAwithJAVA/tree/master/0301-remove-invalid-parentheses) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/pyakio/DSAwithJAVA/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
 | [0678-valid-parenthesis-string](https://github.com/pyakio/DSAwithJAVA/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0856-score-of-parentheses](https://github.com/pyakio/DSAwithJAVA/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/pyakio/DSAwithJAVA/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/pyakio/DSAwithJAVA/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/pyakio/DSAwithJAVA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/pyakio/DSAwithJAVA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0836-rectangle-overlap](https://github.com/pyakio/DSAwithJAVA/tree/master/0836-rectangle-overlap) |
@@ -262,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/pyakio/DSAwithJAVA/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/pyakio/DSAwithJAVA/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/pyakio/DSAwithJAVA/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Binary Indexed Tree
