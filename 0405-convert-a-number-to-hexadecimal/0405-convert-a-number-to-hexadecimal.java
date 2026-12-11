@@ -1,20 +1,20 @@
 class Solution {
     public String toHex(int num) {
-        if (num == 0) {
-            return "0";
-        }
+        if (num == 0) return "0";
 
-        char[] hex = {'0', '1', '2', '3', '4', '5', '6', '7',
-                      '8', '9', 'a', 'b', 'c', 'd', 'e', 'f'};
-
-        char[] result = new char[8];
-        int i = 8;
+        StringBuilder sb = new StringBuilder();
 
         while (num != 0) {
-            int remainder = num & 15;
-            result[--i] = hex[remainder];
+            int digit = num & 15;
+
+            if (digit < 10) {
+                sb.append((char) ('0' + digit));
+            } else {
+                sb.append((char) ('a' + digit - 10));
+            }
+
             num >>>= 4;
         }
-        return new String(result, i, 8 - i);
+        return sb.reverse().toString();
     }
 }
