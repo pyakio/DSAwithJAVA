@@ -1,14 +1,18 @@
 class Solution {
     public long maxProduct(int[] nums) {
-        long[] arr = new long[nums.length];
+        long max1 = 0;
+        long max2 = 0;
 
-        for (int i = 0; i < nums.length; i++) {
-            arr[i] = Math.abs((long) nums[i]);
+        for (int num : nums) {
+            long val = Math.abs((long) num);
+
+            if (val >= max1) {
+                max2 = max1;
+                max1 = val;
+            } else if (val > max2) {
+                max2 = val;
+            }
         }
-
-        Arrays.sort(arr);
-        int n = arr.length;
-
-        return arr[n - 1] * arr[n - 2] * 100_000L;
+        return max1 * max2 * 100_000L;
     }
 }
