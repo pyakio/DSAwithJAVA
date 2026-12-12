@@ -7,7 +7,6 @@ class Solution {
         }
 
         Arrays.sort(arr);
-
         int n = arr.length;
 
         return arr[n - 1] * arr[n - 2] * 100_000L;
