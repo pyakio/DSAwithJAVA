@@ -1,14 +1,17 @@
 class Solution {
     public List<Integer> getRow(int rowIndex) {
-            List<Integer> result = new ArrayList<>();
+        
+        List<Integer> result = new ArrayList<>();
 
-              long num = 1;
+        result.add(1);
 
-        for (int i = 0; i <= rowIndex; i++) {
-            result.add((int) num);
-            num = num * (rowIndex - i) / (i + 1);
+        for (int i = 1; i <= rowIndex; i++) {
+            result.add(1);
+
+            for (int j = i - 1; j >= 1; j--) {
+                result.set(j, result.get(j) + result.get(j - 1));
+            }
         }
         return result;
-
     }
 }
