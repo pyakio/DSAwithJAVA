@@ -15,25 +15,29 @@
  */
 class Solution {
     public List<Integer> postorderTraversal(TreeNode root) {
-         List<Integer> result = new ArrayList<>();
-        Stack<TreeNode> stack = new Stack<>();
-        TreeNode lastVisited = null;
+        List<Integer> result = new ArrayList<>();
 
-        while (root != null || !stack.isEmpty()) {
+        if (root == null) {
+            return result;
+        }
 
-            if (root != null) {
-                stack.push(root);
-                root = root.left;
-            } else {
-                TreeNode peekNode = stack.peek();
+        Stack<TreeNode> s1 = new Stack<>();
+        Stack<TreeNode> s2 = new Stack<>();
 
-                if (peekNode.right != null && lastVisited != peekNode.right) {
-                    root = peekNode.right;
-                } else {
-                    result.add(peekNode.val);
-                    lastVisited = stack.pop();
-                }
+        s1.push(root);
+
+        while (!s1.isEmpty()) {
+            TreeNode node = s1.pop();
+            s2.push(node);
+            if (node.left != null) {
+                s1.push(node.left);
             }
+            if (node.right != null) {
+                s1.push(node.right);
+            }
+        }
+        while (!s2.isEmpty()) {
+            result.add(s2.pop().val);
         }
         return result;
     }
