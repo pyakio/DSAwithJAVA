@@ -4,7 +4,6 @@ class Solution {
         for (int bulb : bulbs) {
             on[bulb] = !on[bulb];
         }
-
         List<Integer> res = new ArrayList<>();
 
         for (int i = 1; i <= 100; i++) {
