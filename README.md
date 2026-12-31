@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/pyakio/DSAwithJAVA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/pyakio/DSAwithJAVA/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/pyakio/DSAwithJAVA/tree/master/1254-number-of-closed-islands) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/pyakio/DSAwithJAVA/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1352-product-of-the-last-k-numbers](https://github.com/pyakio/DSAwithJAVA/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/pyakio/DSAwithJAVA/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/pyakio/DSAwithJAVA/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/pyakio/DSAwithJAVA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0836-rectangle-overlap](https://github.com/pyakio/DSAwithJAVA/tree/master/0836-rectangle-overlap) |
 | [1201-ugly-number-iii](https://github.com/pyakio/DSAwithJAVA/tree/main/1201-ugly-number-iii/) | Medium |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/pyakio/DSAwithJAVA/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1352-product-of-the-last-k-numbers](https://github.com/pyakio/DSAwithJAVA/tree/master/1352-product-of-the-last-k-numbers) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/pyakio/DSAwithJAVA/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 | [2409-count-days-spent-together](https://github.com/pyakio/DSAwithJAVA/tree/master/2409-count-days-spent-together) |
